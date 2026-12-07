@@ -1,0 +1,7 @@
+{
+  "name": "PetPortal",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/romaindurand/PetPortal",
+  "description": "Tamed animals can walk through linked wood and stone portals. Dead Raiser and Spirit Caller summons keep their vanilla behavior.",
+  "dependencies": ["denikson-BepInExPack_Valheim-5.4.2360"]
+}
