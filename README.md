@@ -7,3 +7,9 @@ Wild creatures and the Dead Raiser and Spirit Caller summons use their normal po
 ## Installation
 
 Install BepInExPack Valheim, then install PetPortal through your mod manager or place `PetPortal.dll` in `BepInEx/plugins`. In multiplayer, install PetPortal on the host or dedicated server and on each client so it can work wherever Valheim assigns control of the animal.
+
+## Changelog
+
+### 1.0.0 (2026-12-07)
+
+- Tamed animals can walk through linked wood and stone portals on their own. World portal restrictions still apply, and saddled animals can travel after you dismount.

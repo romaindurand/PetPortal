@@ -8,7 +8,7 @@ namespace PetPortal
     public sealed class Plugin : BaseUnityPlugin
     {
         private const string Guid = "fr.romaindurand.petportal";
-        private const string Version = "1.0.0";
+        private const string Version = "1.0.1";
 
         private Harmony harmony;
 
